@@ -74,6 +74,8 @@ grad_model = tf.keras.models.Model(
 with st.sidebar:
     st.image(icon)
     st.subheader("Automated Knee Osteoarthritis Classification")
+    st.caption("Priyanka Soni & Akash Rout")
+
     st.subheader(":arrow_up: Upload image")
     uploaded_file = st.file_uploader("Choose x-ray image")
 
